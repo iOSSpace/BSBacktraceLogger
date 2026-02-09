@@ -12,9 +12,10 @@
 		9BD96D1A1D71AA630046048A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9BD96D0E1D71AA630046048A /* LaunchScreen.storyboard */; };
 		9BD96D1B1D71AA630046048A /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9BD96D101D71AA630046048A /* Main.storyboard */; };
 		9BD96D1C1D71AA630046048A /* BSBacktraceLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 9BD96D131D71AA630046048A /* BSBacktraceLogger.m */; };
-		9BD96D1D1D71AA630046048A /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 9BD96D141D71AA630046048A /* Info.plist */; };
 		9BD96D1E1D71AA630046048A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 9BD96D151D71AA630046048A /* main.m */; };
 		9BD96D1F1D71AA630046048A /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 9BD96D171D71AA630046048A /* ViewController.m */; };
+		DB05F7E32BCD14690013B870 /* SMCallStack.m in Sources */ = {isa = PBXBuildFile; fileRef = DB05F7E22BCD14690013B870 /* SMCallStack.m */; };
+		DB05F7E62BCD146F0013B870 /* SMCallLib.m in Sources */ = {isa = PBXBuildFile; fileRef = DB05F7E42BCD146F0013B870 /* SMCallLib.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -30,6 +31,10 @@
 		9BD96D151D71AA630046048A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		9BD96D161D71AA630046048A /* ViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
 		9BD96D171D71AA630046048A /* ViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		DB05F7E12BCD14690013B870 /* SMCallStack.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SMCallStack.h; sourceTree = "<group>"; };
+		DB05F7E22BCD14690013B870 /* SMCallStack.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SMCallStack.m; sourceTree = "<group>"; };
+		DB05F7E42BCD146F0013B870 /* SMCallLib.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SMCallLib.m; sourceTree = "<group>"; };
+		DB05F7E52BCD146F0013B870 /* SMCallLib.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SMCallLib.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -62,6 +67,10 @@
 		9BD96D0A1D71AA630046048A /* BSBacktraceLogger */ = {
 			isa = PBXGroup;
 			children = (
+				DB05F7E52BCD146F0013B870 /* SMCallLib.h */,
+				DB05F7E42BCD146F0013B870 /* SMCallLib.m */,
+				DB05F7E12BCD14690013B870 /* SMCallStack.h */,
+				DB05F7E22BCD14690013B870 /* SMCallStack.m */,
 				9BD96D0B1D71AA630046048A /* AppDelegate.h */,
 				9BD96D0C1D71AA630046048A /* AppDelegate.m */,
 				9BD96D0D1D71AA630046048A /* Assets.xcassets */,
@@ -109,15 +118,16 @@
 				TargetAttributes = {
 					9BA9BB4E1D6FEA4C00A579CA = {
 						CreatedOnToolsVersion = 7.3.1;
-						DevelopmentTeam = U2HX3RFD94;
+						DevelopmentTeam = 2U69477MSV;
 					};
 				};
 			};
-			buildConfigurationList = 9BA9BB4A1D6FEA4C00A579CA /* Build configuration list for PBXProject "BSBacktraceLogger" */;
+			buildConfigurationList = 9BA9BB4A1D6FEA4C00A579CA /* Build configuration list for PBXProject "BsBacktraceLogger" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 				Base,
 			);
@@ -139,7 +149,6 @@
 				9BD96D191D71AA630046048A /* Assets.xcassets in Resources */,
 				9BD96D1B1D71AA630046048A /* Main.storyboard in Resources */,
 				9BD96D1A1D71AA630046048A /* LaunchScreen.storyboard in Resources */,
-				9BD96D1D1D71AA630046048A /* Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -153,6 +162,8 @@
 				9BD96D1F1D71AA630046048A /* ViewController.m in Sources */,
 				9BD96D181D71AA630046048A /* AppDelegate.m in Sources */,
 				9BD96D1E1D71AA630046048A /* main.m in Sources */,
+				DB05F7E62BCD146F0013B870 /* SMCallLib.m in Sources */,
+				DB05F7E32BCD14690013B870 /* SMCallStack.m in Sources */,
 				9BD96D1C1D71AA630046048A /* BSBacktraceLogger.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -267,6 +278,8 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2U69477MSV;
 				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
 				INFOPLIST_FILE = BSBacktraceLogger/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
@@ -279,6 +292,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = 2U69477MSV;
 				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
 				INFOPLIST_FILE = BSBacktraceLogger/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
@@ -290,7 +304,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		9BA9BB4A1D6FEA4C00A579CA /* Build configuration list for PBXProject "BSBacktraceLogger" */ = {
+		9BA9BB4A1D6FEA4C00A579CA /* Build configuration list for PBXProject "BsBacktraceLogger" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				9BA9BB641D6FEA4C00A579CA /* Debug */,

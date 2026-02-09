@@ -6,10 +6,9 @@
 //  Copyright © 2016年 bestswifter. All rights reserved.
 //
 
-
-
 #import "ViewController.h"
 #import "BSBacktraceLogger.h"
+#import "SMCallStack.h"
 
 @interface ViewController ()
 
@@ -29,8 +28,22 @@
 
 - (void)viewDidLoad {
     [super viewDidLoad];
+    
+//    NSArray<NSString *> *symbols = [NSThread callStackSymbols];
+//    NSLog(@"the symbols = %@", symbols);
+//    BSLOG_MAIN
+    
+//    NSString *callStackStr = [SMCallStack callStackWithType:SMCallStackTypeMain];
+//    NSLog(@"call stack string = %@", callStackStr);
+    
     dispatch_async(dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_HIGH, 0), ^{
-        BSLOG_MAIN  // 打印主线程调用栈， BSLOG 打印当前线程，BSLOG_ALL 打印所有线程
+//        NSArray<NSString *> *symbols = [NSThread callStackSymbols];
+//        NSLog(@"the symbols = %@", symbols);
+        
+            NSString *callStackStr = [SMCallStack callStackWithType:SMCallStackTypeMain];
+            NSLog(@"call stack string = %@", callStackStr);
+        // BSLOG_MAIN  // 打印主线程调用栈， BSLOG 打印当前线程，BSLOG_ALL 打印所有线程
+//        BSLOG_ALL
         // 调用 [BSBacktraceLogger bs_backtraceOfCurrentThread] 这一系列的方法可以获取字符串，然后选择上传服务器或者其他处理。
     });
     [self foo];
